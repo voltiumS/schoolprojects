@@ -1,0 +1,21 @@
+# Compiled binaries
+*.exe
+
+# Log files
+*.log
+
+# Compiled object files
+*.o
+
+# Specification files
+*.spec
+
+# OS-specific files (macOS)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# OS-specific files (Windows)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
